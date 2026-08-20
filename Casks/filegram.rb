@@ -1,6 +1,6 @@
 cask "filegram" do
-  version "0.2.7"
-  sha256 "45bec7dd1eaad50749f0a5ca3ae43aface1cb84ac876cab20003789777f07e43"
+  version "0.2.8"
+  sha256 "e9af5957bdf2cdccda8782c94a3f9d500fd652eb046d4f4703a279aff53c08ce"
 
   url "https://github.com/filegram/filegram-desktop/releases/download/v#{version}/filegram-macos-universal.dmg",
       verified: "github.com/filegram/filegram-desktop/"
